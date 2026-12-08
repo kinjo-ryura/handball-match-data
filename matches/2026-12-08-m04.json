@@ -1,0 +1,2717 @@
+{
+  "facts": [
+    {
+      "factID": "9d528f71-e322-5169-8383-8a15dc289795",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 3352.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1163.0
+            }
+          },
+          "kind": "phaseStart",
+          "phaseStart": {
+            "kind": "regular"
+          },
+          "stoppage": null
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:00:00Z"
+    },
+    {
+      "factID": "29f14268-e42d-5e1f-bd9d-c7697a42aaec",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1259.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_08",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:01:41Z"
+    },
+    {
+      "factID": "bc388d59-ae10-51b5-9eaf-9e5e749db26e",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1272.0
+            }
+          },
+          "kind": "yellowCard",
+          "note": null,
+          "playerKey": "home_07",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:01:53Z"
+    },
+    {
+      "factID": "d33a72d4-8d90-56cd-8d32-ecdc904abe62",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1324.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_08",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:02:46Z"
+    },
+    {
+      "factID": "8ff11cd3-585f-5e26-97dc-5775193ca343",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1337.0
+            }
+          },
+          "kind": "yellowCard",
+          "note": null,
+          "playerKey": "home_21",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:02:58Z"
+    },
+    {
+      "factID": "3862592e-0b8f-5c11-b7b0-a44becaa999c",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1339.0
+            }
+          },
+          "kind": "shotMissed",
+          "note": "7mスロー失敗",
+          "playerKey": "away_09",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:02:58Z"
+    },
+    {
+      "factID": "25aede98-2e73-50e1-9754-d7c8bd7e2676",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 1360.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1341.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:02:58Z"
+    },
+    {
+      "factID": "eae59f74-9947-5751-89a3-80b1bf7a6ff2",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1397.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_18",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:03:33Z"
+    },
+    {
+      "factID": "9bcf166e-afff-547a-8011-2e4e6d0cce1e",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1433.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_02",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:04:11Z"
+    },
+    {
+      "factID": "39070617-08d7-55ad-91bc-0e90f0ffa059",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1463.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_21",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:04:41Z"
+    },
+    {
+      "factID": "712822e7-a034-5dd7-969a-c40e52de4f69",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 1506.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1492.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:05:10Z"
+    },
+    {
+      "factID": "aaaaff93-bc1d-5e69-a73f-77dd55d9c23f",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1560.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_58",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:06:13Z"
+    },
+    {
+      "factID": "7e190172-5368-59e6-8224-8e1db58a70f2",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 1627.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1615.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:06:59Z"
+    },
+    {
+      "factID": "3b7231b7-e27b-586c-aa7b-e85f2b231789",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1631.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_10",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:07:02Z"
+    },
+    {
+      "factID": "92b1640e-f28b-525a-b896-921836774d6c",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1657.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_18",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:07:36Z"
+    },
+    {
+      "factID": "27b393e5-1c70-5339-8c83-d23e1a6cb186",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1701.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_08",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:08:19Z"
+    },
+    {
+      "factID": "2f8a66ac-d50d-5202-a995-5f22c85df66b",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1711.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_09",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:08:29Z"
+    },
+    {
+      "factID": "9ce0495d-3f4e-528a-8f21-e6168b5e7668",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1747.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_18",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:09:05Z"
+    },
+    {
+      "factID": "28bd8e15-784b-5256-8167-5ee41379c1c5",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 1786.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1774.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:09:26Z"
+    },
+    {
+      "factID": "74dcf188-f556-5d74-b41c-347ecefe89d1",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1870.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_09",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:10:55Z"
+    },
+    {
+      "factID": "6310cb0e-5631-560f-9f1b-8e815621ffca",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 1937.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1919.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:11:39Z"
+    },
+    {
+      "factID": "d8d0a7a7-b9c4-5be6-a8c9-d04e691575ca",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1942.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_10",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:11:45Z"
+    },
+    {
+      "factID": "a03f7d2a-3918-51c0-b60b-ae53dfb4b2dc",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1958.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_09",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:12:07Z"
+    },
+    {
+      "factID": "abad8193-221d-59eb-955d-ae29ed510be2",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 1990.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_04",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:12:36Z"
+    },
+    {
+      "factID": "49261990-0dde-598c-b99b-288de24d3566",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2043.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_18",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:13:31Z"
+    },
+    {
+      "factID": "cf35ad9a-42ef-5a1e-9298-83987a34b540",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2073.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_08",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:13:58Z"
+    },
+    {
+      "factID": "defc3998-af92-5946-b6c7-4d4ab5ea10ec",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2108.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_58",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:14:36Z"
+    },
+    {
+      "factID": "8d460d8e-43b5-5826-889d-4a411f3ce2e6",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2140.0
+            }
+          },
+          "kind": "twoMinuteSuspension",
+          "note": null,
+          "playerKey": "away_71",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:15:06Z"
+    },
+    {
+      "factID": "6fbddeb2-8aa8-58ae-8a0a-71eee98f7481",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 2179.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2145.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:15:07Z"
+    },
+    {
+      "factID": "18715d2a-4ad6-535f-84da-14186da6fbfb",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2181.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_18",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:15:06Z"
+    },
+    {
+      "factID": "4573a045-66eb-5495-989a-07120b932d40",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2214.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_58",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:15:47Z"
+    },
+    {
+      "factID": "fc5eedaa-9183-5d1d-a95b-20503fe42577",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2244.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_08",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:16:20Z"
+    },
+    {
+      "factID": "a87371de-39ff-5f05-88a0-3e292420ccab",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2281.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_09",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:16:53Z"
+    },
+    {
+      "factID": "66637caa-6346-5087-a9b7-17789472d7a7",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2333.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_37",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:17:47Z"
+    },
+    {
+      "factID": "6be6de92-4cb3-5b54-a105-cbaa79af6e67",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2397.0
+            }
+          },
+          "kind": "twoMinuteSuspension",
+          "note": null,
+          "playerKey": "home_88",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:18:49Z"
+    },
+    {
+      "factID": "f170757b-9f2c-5cb1-b819-d548d4fde178",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 2428.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2402.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:18:50Z"
+    },
+    {
+      "factID": "10bc5d38-54d2-547b-83ed-522b147cd41f",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2433.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_38",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:18:49Z"
+    },
+    {
+      "factID": "aae7ffbb-65d3-57c2-b5d4-4319559814fc",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2472.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_37",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:19:36Z"
+    },
+    {
+      "factID": "a73f99aa-d08d-580e-9272-eeb35c29bc68",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 2568.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2497.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": null,
+            "stoppageKind": "timeout"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:19:58Z"
+    },
+    {
+      "factID": "93aded51-433e-5508-a541-48f0a3478851",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2588.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_71",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:20:15Z"
+    },
+    {
+      "factID": "a6cfb41b-af2e-50ec-b23c-37f11aad772f",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2602.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_02",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:20:58Z"
+    },
+    {
+      "factID": "2a1995d5-fa61-5e75-871b-fc34ef418fb8",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 2681.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2668.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:21:39Z"
+    },
+    {
+      "factID": "e9fa9476-ff8c-511b-9d08-f5fe2f0d8656",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2703.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_03",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:22:11Z"
+    },
+    {
+      "factID": "777da651-b9c3-5599-8120-1f001385bc27",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2751.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_41",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:22:53Z"
+    },
+    {
+      "factID": "f71df794-168d-5059-ae6a-a4a36d73ef72",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 2868.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2843.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:24:21Z"
+    },
+    {
+      "factID": "b13c3c55-0dfc-5a2b-b844-fa4dbf43894c",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2882.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_08",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:24:40Z"
+    },
+    {
+      "factID": "5783dfb9-e299-5f33-9328-66135306af60",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 2957.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 2895.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": null,
+            "stoppageKind": "timeout"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:24:47Z"
+    },
+    {
+      "factID": "f9414bdb-0c4d-5144-9c23-e44f80a88f20",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 3020.0
+            }
+          },
+          "kind": "twoMinuteSuspension",
+          "note": null,
+          "playerKey": "away_37",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:25:55Z"
+    },
+    {
+      "factID": "8e4cfefe-f5e2-558e-b5c4-a33a29a72324",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 3022.0
+            }
+          },
+          "kind": "shotMissed",
+          "note": "7mスロー失敗",
+          "playerKey": "home_71",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:25:55Z"
+    },
+    {
+      "factID": "e0ad12cf-c01c-5cfb-a756-1a85e38e9c5a",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 3048.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 3025.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:25:56Z"
+    },
+    {
+      "factID": "6b4dd28f-1311-542e-8ac2-6b54443fef3d",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 3090.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_58",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:26:45Z"
+    },
+    {
+      "factID": "74bf8eb9-9b60-5233-aea2-84c6e472ba15",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 3158.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 3137.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:27:25Z"
+    },
+    {
+      "factID": "aeeebf3b-e9d0-5412-ab8e-22c027730ee2",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 3159.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_10",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:27:29Z"
+    },
+    {
+      "factID": "5e55793e-6926-5ec9-8374-2f350b092a3f",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 3203.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_08",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:28:16Z"
+    },
+    {
+      "factID": "828b724b-665c-59b1-97b1-f1632fb37035",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 3246.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 3236.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:28:43Z"
+    },
+    {
+      "factID": "f3050fb8-0b42-5f22-bd22-238f557f8276",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 3254.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_05",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:28:41Z"
+    },
+    {
+      "factID": "4687cb5d-b2e5-576d-8f53-4d955ef2f806",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 3302.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 3293.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:29:30Z"
+    },
+    {
+      "factID": "e6b5affc-3c73-5239-86d8-6337478b28cc",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 3344.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 3324.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:29:52Z"
+    },
+    {
+      "factID": "70b3038f-fbcf-5589-a5e1-203cbb054dc7",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 6379.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 4262.0
+            }
+          },
+          "kind": "phaseStart",
+          "phaseStart": {
+            "kind": "regular"
+          },
+          "stoppage": null
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:30:00Z"
+    },
+    {
+      "factID": "253adbec-eb08-5c3c-9fcc-d81a40550ec8",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 4302.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_28",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:30:41Z"
+    },
+    {
+      "factID": "3d8fa5e7-6a1c-5834-a29b-874c92a2263c",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 4355.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 4347.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:31:25Z"
+    },
+    {
+      "factID": "31f6bf54-5c87-5efd-9041-adc9f63613c0",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 4393.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_99",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:32:06Z"
+    },
+    {
+      "factID": "9e77241e-16fd-502a-b5c7-7d86458baa34",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 4420.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_06",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:32:31Z"
+    },
+    {
+      "factID": "f8baddcd-3cb5-5169-b7fb-44b98c4aa139",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 4463.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 4445.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:32:55Z"
+    },
+    {
+      "factID": "161849a9-9525-51ed-832a-564dca7d108f",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 4481.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_10",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:32:51Z"
+    },
+    {
+      "factID": "eaeba765-c81b-506b-b2d1-7b19f820b232",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 4546.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_18",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:33:51Z"
+    },
+    {
+      "factID": "579d7ee5-8188-540e-a76e-1bcbedae5f11",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 4572.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_02",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:34:20Z"
+    },
+    {
+      "factID": "3a9f9ef4-53a5-5080-ab22-c9d2cf52ea83",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 4598.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_21",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:35:10Z"
+    },
+    {
+      "factID": "cd1579fa-86bc-56e9-b101-d6f6ffa43f59",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 4625.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 4608.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:35:20Z"
+    },
+    {
+      "factID": "11d801d8-b58f-584a-8d10-69f6c0dc613a",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 4699.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_09",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:36:38Z"
+    },
+    {
+      "factID": "8c748836-7d52-53bb-b3e8-6e114e73f855",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 4764.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 4743.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:37:18Z"
+    },
+    {
+      "factID": "2a56e97b-cd4e-54d4-be92-5c13a89c36aa",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 4778.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_06",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:37:34Z"
+    },
+    {
+      "factID": "05ed2c73-cbb5-5978-b45d-8d951157949b",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 4862.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_04",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:38:58Z"
+    },
+    {
+      "factID": "7c0c3ead-1c64-54b8-8b00-d59e5895676c",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 4870.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_71",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:39:08Z"
+    },
+    {
+      "factID": "fd7cffa6-05e4-5063-96a2-6b93bb0af43f",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 4916.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_28",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:39:53Z"
+    },
+    {
+      "factID": "48448d9e-4660-55fd-b253-4355b130c670",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 5010.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 4931.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": null,
+            "stoppageKind": "timeout"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:40:04Z"
+    },
+    {
+      "factID": "85675c13-59d9-531a-a3dc-6e9b7924465f",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 5067.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5044.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:40:39Z"
+    },
+    {
+      "factID": "77e3b56e-7dc1-5b5e-8989-b345ec5d6b51",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5070.0
+            }
+          },
+          "kind": "shotMissed",
+          "note": "7mスロー失敗",
+          "playerKey": "away_08",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:40:44Z"
+    },
+    {
+      "factID": "63472da0-accf-50e2-abbb-517e51ef5d2e",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5114.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_06",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:41:29Z"
+    },
+    {
+      "factID": "7dabc956-94fe-5f50-8527-8d3a72b40ea3",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 5150.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5143.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:41:55Z"
+    },
+    {
+      "factID": "4ead1576-244f-5e3b-ab7b-3ed483aa6575",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5179.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_06",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:42:25Z"
+    },
+    {
+      "factID": "8f6447d1-96c0-5fc5-962f-9c4e7c0bc3e2",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5195.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_02",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:42:46Z"
+    },
+    {
+      "factID": "67089393-3218-59d4-acf1-8a9931c3dc83",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5233.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_28",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:43:22Z"
+    },
+    {
+      "factID": "da5e7913-4275-5714-b245-17d134cc3a5d",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5266.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_06",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:43:56Z"
+    },
+    {
+      "factID": "9ba64d60-2093-5dba-bf71-e2b4b5e98ce7",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5314.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_02",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:44:45Z"
+    },
+    {
+      "factID": "c82059bc-6406-5330-b591-a701b02d2d77",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5369.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_28",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:45:42Z"
+    },
+    {
+      "factID": "d3693726-edb1-55dc-83ef-71472193ed6b",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 5421.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5400.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": "自動検出 (未検証)",
+            "stoppageKind": "pause"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:46:05Z"
+    },
+    {
+      "factID": "dc5cb1fd-359c-5759-8cb7-50009a047174",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5430.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_71",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:46:17Z"
+    },
+    {
+      "factID": "712312eb-60d5-5992-a916-726c13e4fd12",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5456.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_05",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:46:45Z"
+    },
+    {
+      "factID": "08f52eef-019f-5d0b-b409-ef53214514dc",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5461.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_71",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:46:50Z"
+    },
+    {
+      "factID": "5eea0e19-acc0-56d4-a99a-618325e0de8f",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5505.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_28",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:47:34Z"
+    },
+    {
+      "factID": "9d573d83-bfdd-5f2c-a058-307fe4ac2936",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 5578.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5516.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": null,
+            "stoppageKind": "timeout"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:47:39Z"
+    },
+    {
+      "factID": "f5756f1a-b453-5b12-a74c-cac72a773f37",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5682.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_06",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:49:29Z"
+    },
+    {
+      "factID": "16f3a03a-72bc-51fd-bc5e-b9a410dabbc5",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5865.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_41",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:52:32Z"
+    },
+    {
+      "factID": "694656a3-0c66-55a8-bae7-597edbb9c9bb",
+      "payload": {
+        "control": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": 5944.0,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5883.0
+            }
+          },
+          "kind": "stoppage",
+          "phaseStart": null,
+          "stoppage": {
+            "note": null,
+            "stoppageKind": "timeout"
+          }
+        },
+        "kind": "control",
+        "play": null
+      },
+      "recordedAt": "2026-12-08T00:52:44Z"
+    },
+    {
+      "factID": "1eec183d-dd1a-54b1-91f9-b00d2c41a974",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 5969.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "home_18",
+          "relatedPlayerKey": null,
+          "teamKey": "home",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:53:18Z"
+    },
+    {
+      "factID": "580d5c3a-8abc-590f-9cf5-67f28bce0afc",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 6009.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_17",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:53:51Z"
+    },
+    {
+      "factID": "5d5f65b0-e8ea-5450-bd64-9b8a34aa9699",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 6092.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_38",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:55:17Z"
+    },
+    {
+      "factID": "1f0deb24-5fb3-5e0a-a7aa-21ac9c768bdc",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 6108.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_37",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:55:36Z"
+    },
+    {
+      "factID": "8f9de3fa-1ee4-52c6-b9eb-246efd536c4e",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 6183.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_28",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:56:48Z"
+    },
+    {
+      "factID": "45d57b8a-800e-5bc9-b0e0-71e07e8481d4",
+      "payload": {
+        "control": null,
+        "kind": "play",
+        "play": {
+          "anchor": {
+            "endMatchElapsedSeconds": null,
+            "endVideoElapsedSeconds": null,
+            "kind": "videoClock",
+            "matchClock": null,
+            "videoClock": {
+              "elapsedSeconds": 6358.0
+            }
+          },
+          "kind": "goal",
+          "note": null,
+          "playerKey": "away_17",
+          "relatedPlayerKey": null,
+          "teamKey": "away",
+          "title": null
+        }
+      },
+      "recordedAt": "2026-12-08T00:59:43Z"
+    }
+  ],
+  "match": {
+    "configuration": {
+      "kind": "video",
+      "timer": null,
+      "video": {
+        "source": {
+          "externalID": "_ohxuKa1nbU",
+          "provider": "youtube"
+        }
+      },
+      "videoHighlight": null
+    },
+    "date": "2026-12-08T00:00:00Z",
+    "displayName": "MILLENARIO AICHI vs 大阪体育大学"
+  },
+  "schemaVersion": 2,
+  "teams": {
+    "away": {
+      "key": "away",
+      "name": "大阪体育大学",
+      "players": [
+        {
+          "jerseyNumber": 2,
+          "key": "away_02",
+          "name": "橘光太郎"
+        },
+        {
+          "jerseyNumber": 5,
+          "key": "away_05",
+          "name": "大田一輝"
+        },
+        {
+          "jerseyNumber": 8,
+          "key": "away_08",
+          "name": "門野空大"
+        },
+        {
+          "jerseyNumber": 9,
+          "key": "away_09",
+          "name": "堀洸志郎"
+        },
+        {
+          "jerseyNumber": 17,
+          "key": "away_17",
+          "name": "石原直弥"
+        },
+        {
+          "jerseyNumber": 18,
+          "key": "away_18",
+          "name": "林輝樹"
+        },
+        {
+          "jerseyNumber": 25,
+          "key": "away_25",
+          "name": "高尾勇羽"
+        },
+        {
+          "jerseyNumber": 28,
+          "key": "away_28",
+          "name": "門田晃季"
+        },
+        {
+          "jerseyNumber": 37,
+          "key": "away_37",
+          "name": "中島全就"
+        },
+        {
+          "jerseyNumber": 38,
+          "key": "away_38",
+          "name": "竹下颯斗"
+        },
+        {
+          "jerseyNumber": 58,
+          "key": "away_58",
+          "name": "青木悠一郎"
+        },
+        {
+          "jerseyNumber": 71,
+          "key": "away_71",
+          "name": "原田浩天"
+        },
+        {
+          "jerseyNumber": 75,
+          "key": "away_75",
+          "name": "和田拓馬"
+        },
+        {
+          "jerseyNumber": 77,
+          "key": "away_77",
+          "name": "林田凌和"
+        },
+        {
+          "jerseyNumber": 84,
+          "key": "away_84",
+          "name": "武田琉星"
+        },
+        {
+          "jerseyNumber": 99,
+          "key": "away_99",
+          "name": "田代稔"
+        }
+      ]
+    },
+    "home": {
+      "key": "home",
+      "name": "MILLENARIO AICHI",
+      "players": [
+        {
+          "jerseyNumber": 3,
+          "key": "home_03",
+          "name": "原貴之"
+        },
+        {
+          "jerseyNumber": 4,
+          "key": "home_04",
+          "name": "加藤聖也"
+        },
+        {
+          "jerseyNumber": 5,
+          "key": "home_05",
+          "name": "岡山健太"
+        },
+        {
+          "jerseyNumber": 6,
+          "key": "home_06",
+          "name": "岩田大"
+        },
+        {
+          "jerseyNumber": 7,
+          "key": "home_07",
+          "name": "成田有智"
+        },
+        {
+          "jerseyNumber": 8,
+          "key": "home_08",
+          "name": "野田祐希"
+        },
+        {
+          "jerseyNumber": 10,
+          "key": "home_10",
+          "name": "長江光将"
+        },
+        {
+          "jerseyNumber": 12,
+          "key": "home_12",
+          "name": "田形勇太"
+        },
+        {
+          "jerseyNumber": 16,
+          "key": "home_16",
+          "name": "森洋允"
+        },
+        {
+          "jerseyNumber": 18,
+          "key": "home_18",
+          "name": "廣澤勇利"
+        },
+        {
+          "jerseyNumber": 21,
+          "key": "home_21",
+          "name": "中山大旗"
+        },
+        {
+          "jerseyNumber": 25,
+          "key": "home_25",
+          "name": "西村勇志"
+        },
+        {
+          "jerseyNumber": 33,
+          "key": "home_33",
+          "name": "加藤沙稔"
+        },
+        {
+          "jerseyNumber": 41,
+          "key": "home_41",
+          "name": "三澤裕紀"
+        },
+        {
+          "jerseyNumber": 71,
+          "key": "home_71",
+          "name": "中野創介"
+        },
+        {
+          "jerseyNumber": 88,
+          "key": "home_88",
+          "name": "中村領佑"
+        }
+      ]
+    }
+  }
+}
