@@ -365,6 +365,16 @@
 | `anchor` | `SampleFactAnchor` | 後述 |
 | `title` | String? | `freeNote` 用の見出し |
 | `note` | String? | 自由記述 |
+| `whistleVideoElapsedSeconds` | Double? | `goal` だけ。審判が得点の笛を鳴らし始めた動画の秒（`videoClock` と同じ数え方）。分からない得点は省く。下の「得点の笛」 |
+
+##### 得点の笛
+
+**得点は笛より前に起きる**ので、`whistleVideoElapsedSeconds` は得点の秒（`anchor.videoClock`）以上。アプリは読まず（画面は変わらない）、
+切り抜きの道具が場面を少なくとも笛まで流すのに使う（得点の秒が少し早すぎても、ボールが入った直後で切れないように）。
+範囲の終わり（`anchor.endVideoElapsedSeconds`）とは別の事実なので、そちらには入れない（`play` の end は `corpus/unexpectedAnchorEnd`）。
+
+検証 CLI の指摘: `goal` 以外に付いている（`corpus/unexpectedWhistle`）・数でない（`corpus/invalidWhistle`）・
+得点に `videoClock` が無い（`corpus/whistleWithoutVideoClock`）・得点の秒より前（`corpus/whistleBeforeGoal`）。
 
 #### `SampleControlFact`
 
