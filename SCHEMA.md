@@ -34,6 +34,8 @@
     {id}.json       大会（部門を持つ大会は部門）ごとの試合の一覧
   scenes/
     {slug}.json     試合ごとの場面の候補（ある試合だけ。一覧は無い）
+  digests/
+    {id}.json       大会（部門）ごとのまとめ（動画のある試合の得点と場面を 1 ファイルにした写し）
 ```
 
 3 つの一覧（`matches/index.json`・`highlights/index.json`・`competitions/index.json`）は、それぞれのディレクトリの中に置く。
@@ -512,3 +514,27 @@ end の `kind` は start の `kind` を継承する (両方 nil なら range な
 - `scenes` は **`videoElapsedSeconds` の昇順**。場面を番号で指すときは、この配列の並びの順（1 始まり）
 - 選手の名前は持たない。試合の本体の `players[].name` を引く
 - 読む側は、知らない `kind` と、試合にいない `playerKey` の項目を飛ばす（番号は詰めない）
+
+## `/digests/{id}.json`
+
+大会（部門を持つ大会は部門）ごとのまとめ。`id` は `/competitions/{id}.json` と同じで、動画のある試合が 1 つ以上ある一覧にだけ置く。
+その一覧の**動画のある試合**について、試合の本体の一部と場面の候補を 1 ファイルにまとめた**写し**で、新しい情報は持たない。
+試合の数だけ取りに行けない読み手（1 回の処理で取れるファイルの数に上限がある）のために置く。アプリ「ハンド記録」は読まない。
+
+```jsonc
+{
+  "schemaVersion": 2,
+  "matches": [
+    {
+      "slug": "2026-12-10-m20",
+      "match": { /* /matches/{slug}.json と同じ形。ただし facts[] は下の 2 種類だけ */ },
+      "scenes": [ /* /scenes/{slug}.json の scenes[] と同じ。無い試合は [] */ ]
+    }
+  ]
+}
+```
+
+- `matches[]` の並びは `/competitions/{id}.json` の `matches[]` の並び（動画の無い試合は飛ばす）
+- `match` は試合の本体から、`facts[]` を**区切り（`payload.kind` が `control`）と得点（`play` の `kind` が `goal`）だけ**に絞ったもの。
+  ほかの項目（`match`・`teams`・`schemaVersion` など）は本体と同じ。集計や再生には本体（`/matches/{slug}.json`）を使う
+- 本体・場面・一覧が変わると、同じ変更の中で組み直される（食い違っていたら、本体のほうが正しい）
