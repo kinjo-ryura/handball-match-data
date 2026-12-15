@@ -538,4 +538,3 @@ end の `kind` は start の `kind` を継承する (両方 nil なら range な
 - `match` は試合の本体から、`facts[]` を**区切り（`payload.kind` が `control`）と得点（`play` の `kind` が `goal`）だけ**に絞ったもの。
   ほかの項目（`match`・`teams`・`schemaVersion` など）は本体と同じ。集計や再生には本体（`/matches/{slug}.json`）を使う
 - 本体・場面・一覧が変わると、同じ変更の中で組み直される（食い違っていたら、本体のほうが正しい）
-- 読みやすさのための字下げはしていない
