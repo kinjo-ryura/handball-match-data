@@ -32,6 +32,8 @@
   competitions/
     index.json      大会の名簿
     {id}.json       大会（部門を持つ大会は部門）ごとの試合の一覧
+  scenes/
+    {slug}.json     試合ごとの場面の候補（ある試合だけ。一覧は無い）
 ```
 
 3 つの一覧（`matches/index.json`・`highlights/index.json`・`competitions/index.json`）は、それぞれのディレクトリの中に置く。
@@ -477,3 +479,36 @@ end の `kind` は start の `kind` を継承する (両方 nil なら range な
 - `configuration.kind` は通常 `"videoHighlight"` (フル試合と区別)
 - `away.players` は空配列のことがある (home 側の選手だけ取り上げる場合)
 - アプリは読み込み時に `configuration.kind` を `"videoHighlight"` として扱う（本体が `"video"` でもハイライトになる）
+
+## `/scenes/{slug}.json`
+
+試合ごとの、守りの場面の候補。`slug` は `/matches/{slug}.json` と同じで、動画のある試合のうち候補がある試合にだけ置く
+（ファイルが無い試合は、候補が無いものとして扱う）。
+
+**自動で拾った候補で、外れを含む。** 人は 1 件ずつ確かめていない。試合の記録（`facts[]`）とは別のもので、集計には使わない。
+アプリ「ハンド記録」は読まない。
+
+```jsonc
+{
+  "schemaVersion": 2,
+  "scenes": [
+    {
+      "videoElapsedSeconds": 1381.8,
+      "kind": "block",
+      "teamKey": "away",
+      "playerKey": "away_22"
+    }
+  ]
+}
+```
+
+| フィールド | 型 | 説明 |
+|---|---|---|
+| `videoElapsedSeconds` | Double | 動画の頭からの秒。場面そのものはこの数秒前にあることが多い（見るときは 8 秒ほど前から） |
+| `kind` | String | `block`（シュートブロック）/ `passCut`（パスカット）/ `save`（キーパーのセーブ）/ `defense`（そのほかの守り） |
+| `teamKey` | String | 守った側。`home` / `away` |
+| `playerKey` | String | 守った選手。同じ試合の `teams.{teamKey}.players[].key` |
+
+- `scenes` は **`videoElapsedSeconds` の昇順**。場面を番号で指すときは、この配列の並びの順（1 始まり）
+- 選手の名前は持たない。試合の本体の `players[].name` を引く
+- 読む側は、知らない `kind` と、試合にいない `playerKey` の項目を飛ばす（番号は詰めない）
